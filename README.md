@@ -1,6 +1,6 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
-NAME: SAKTHI SABARISH P
-REGISTER NUMBER: 212225040360
+## NAME: SAKTHI SABARISH P
+## REGISTER NUMBER: 212225040360
 ## AIM:
 
 To implement the Classical Planning Algorithm using Python and Breadth-First Search (BFS) to determine the optimal sequence of actions required to reach the goal state from the initial state.
